@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- African pattern -->
+    <item>
+        <bitmap
+            android:src="@drawable/african_pattern"
+            android:gravity="fill"
+            android:alpha="0.20"/>
+    </item>
+
+    <!-- Light overlay to soften it -->
+    <item>
+        <color android:color="#FAF3E0"/>
+    </item>
+
+</layer-list>
